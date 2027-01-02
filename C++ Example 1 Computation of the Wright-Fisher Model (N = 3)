@@ -16,8 +16,8 @@ int main()
 	//N = 3
 	for (int j = 0; j < 7; j++)
 	{
-		p_6j = choosing(6, j) * pow((6.0 / 6), j) * 
-                                    pow((0/ 6), 6 - j);
+		p_6j = choosing(6, j) * pow((5.0 / 6), j) * 
+                                    pow((1.0 / 6), 6 - j);
 		sum += p_6j; 
 		cout << p_6j << endl; 
 	}
